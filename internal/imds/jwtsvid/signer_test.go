@@ -64,7 +64,7 @@ func TestIssueRS256Header(t *testing.T) {
 	token, err := s.Issue(testClaims(100), "https://example.com")
 	require.NoError(t, err)
 
-	jws, err := jose.ParseSigned(token, []jose.SignatureAlgorithm{jose.RS256})
+	jws, err := jose.ParseSignedCompact(token, []jose.SignatureAlgorithm{jose.RS256})
 	require.NoError(t, err)
 	require.Len(t, jws.Signatures, 1)
 
