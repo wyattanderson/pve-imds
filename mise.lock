@@ -43,9 +43,9 @@ version = "0.3.4"
 backend = "go:github.com/caarlos0/pinata"
 specifiers = ["latest"]
 
-[[tools."go:github.com/caarlos0/svu"]]
-version = "1.12.0"
-backend = "go:github.com/caarlos0/svu"
+[[tools."go:github.com/caarlos0/svu/v3"]]
+version = "3.4.4"
+backend = "go:github.com/caarlos0/svu/v3"
 specifiers = ["latest"]
 
 [[tools."go:github.com/goreleaser/goreleaser/v2"]]

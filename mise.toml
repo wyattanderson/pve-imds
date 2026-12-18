@@ -44,7 +44,7 @@ git push origin "$tag"
 [tools]
 "go:github.com/goreleaser/goreleaser/v2" = "latest"
 "go:github.com/caarlos0/pinata" = "latest"
-"go:github.com/caarlos0/svu" = "latest"
 golangci-lint = "latest"
 python = "latest"
 uv = "latest"
+"go:github.com/caarlos0/svu/v3" = "latest"
